@@ -1,0 +1,14 @@
+openai
+openai-agents
+groq
+python-dotenv
+ipykernel
+pandas
+fastapi
+uvicorn
+server
+jira
+langchanin
+langchain_groq
+langgraph
+langchain_core
